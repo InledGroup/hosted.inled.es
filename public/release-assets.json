@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T12:52:02.897Z",
-  "count": 350,
+  "generated_at": "2026-11-29T20:30:52.276Z",
+  "count": 351,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -1001,6 +1001,14 @@
       "release": "assets",
       "content_type": "image/jpeg",
       "uploaded_at": "2026-09-06T21:06:42Z"
+    },
+    {
+      "name": "fdroid-repo-how-to.mp4",
+      "size": 17236160,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/fdroid-repo-how-to.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-11-29T20:30:49Z"
     },
     {
       "name": "flydrop-logo-pulsaros-pulsar.png",
