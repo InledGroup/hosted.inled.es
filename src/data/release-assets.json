@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T18:37:33.818Z",
-  "count": 351,
+  "generated_at": "2026-12-04T21:51:06.386Z",
+  "count": 357,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2323,12 +2323,44 @@
       "uploaded_at": "2026-09-06T21:07:33Z"
     },
     {
+      "name": "seafari-adaptive-colours.mp4",
+      "size": 256390,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/seafari-adaptive-colours.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-04T21:50:37Z"
+    },
+    {
+      "name": "seafari-adblock.mp4",
+      "size": 645244,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/seafari-adblock.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-04T21:50:30Z"
+    },
+    {
       "name": "seafari-demo.mp4",
       "size": 24675863,
       "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/seafari-demo.mp4",
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-09-06T21:07:43Z"
+    },
+    {
+      "name": "seafari-identity.mp4",
+      "size": 274009,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/seafari-identity.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-04T21:50:44Z"
+    },
+    {
+      "name": "seafari-tor.mp4",
+      "size": 219323,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/seafari-tor.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-04T21:50:50Z"
     },
     {
       "name": "seafari-user-agent-demo.mp4",
@@ -2345,6 +2377,22 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-11-22T16:11:20Z"
+    },
+    {
+      "name": "seafari-wallpapers.mp4",
+      "size": 221449,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/seafari-wallpapers.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-04T21:50:57Z"
+    },
+    {
+      "name": "seafari-window-buttons.mp4",
+      "size": 81737,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/seafari-window-buttons.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-04T21:51:03Z"
     },
     {
       "name": "seafari.png",
