@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T11:13:35.125Z",
-  "count": 365,
+  "generated_at": "2026-12-05T12:45:28.561Z",
+  "count": 366,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -1977,6 +1977,14 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-11-22T16:08:24Z"
+    },
+    {
+      "name": "pulsar-demo-2.0-recovery.mp4",
+      "size": 7666987,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-demo-2.0-recovery.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-05T12:45:26Z"
     },
     {
       "name": "pulsar-demo-encryption-pulsaros.mp4",
