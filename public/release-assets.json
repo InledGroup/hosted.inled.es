@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T18:34:50.419Z",
-  "count": 366,
+  "generated_at": "2026-12-05T20:55:23.982Z",
+  "count": 370,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -1979,6 +1979,14 @@
       "uploaded_at": "2026-11-22T16:08:24Z"
     },
     {
+      "name": "pulsar-demo-2.0-liquid-glass.mp4",
+      "size": 2802370,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-demo-2.0-liquid-glass.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-05T20:55:21Z"
+    },
+    {
       "name": "pulsar-demo-2.0-recovery.mp4",
       "size": 7666987,
       "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-demo-2.0-recovery.mp4",
@@ -2361,6 +2369,30 @@
       "release": "assets",
       "content_type": "image/webp",
       "uploaded_at": "2026-09-06T21:07:32Z"
+    },
+    {
+      "name": "sayri-gateway-discord.png",
+      "size": 22282,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/sayri-gateway-discord.png",
+      "release": "assets",
+      "content_type": "image/png",
+      "uploaded_at": "2026-12-05T20:07:45Z"
+    },
+    {
+      "name": "sayri-gateway-telegram.png",
+      "size": 20473,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/sayri-gateway-telegram.png",
+      "release": "assets",
+      "content_type": "image/png",
+      "uploaded_at": "2026-12-05T20:07:45Z"
+    },
+    {
+      "name": "sayri-prismml.png",
+      "size": 33241,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/sayri-prismml.png",
+      "release": "assets",
+      "content_type": "image/png",
+      "uploaded_at": "2026-12-05T20:07:45Z"
     },
     {
       "name": "sayri.png",
