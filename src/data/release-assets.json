@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T09:40:05.760Z",
-  "count": 357,
+  "generated_at": "2026-12-05T11:13:35.125Z",
+  "count": 365,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -451,12 +451,76 @@
       "uploaded_at": "2026-09-06T21:06:26Z"
     },
     {
+      "name": "aiexporter-claude.svg",
+      "size": 1696,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/aiexporter-claude.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-05T11:13:13Z"
+    },
+    {
       "name": "aiexporter-converter.gif",
       "size": 12651959,
       "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/aiexporter-converter.gif",
       "release": "assets",
       "content_type": "image/gif",
       "uploaded_at": "2026-09-06T21:06:29Z"
+    },
+    {
+      "name": "aiexporter-deepseek.svg",
+      "size": 2164,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/aiexporter-deepseek.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-05T11:13:01Z"
+    },
+    {
+      "name": "aiexporter-gemini.svg",
+      "size": 2836,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/aiexporter-gemini.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-05T11:12:55Z"
+    },
+    {
+      "name": "aiexporter-google-ai.svg",
+      "size": 920,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/aiexporter-google-ai.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-05T11:13:26Z"
+    },
+    {
+      "name": "aiexporter-kimi.svg",
+      "size": 781,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/aiexporter-kimi.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-05T11:13:07Z"
+    },
+    {
+      "name": "aiexporter-notebooklm.svg",
+      "size": 662,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/aiexporter-notebooklm.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-05T11:13:32Z"
+    },
+    {
+      "name": "aiexporter-openai.svg",
+      "size": 1687,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/aiexporter-openai.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-05T11:13:20Z"
+    },
+    {
+      "name": "aiexporter-perplexity.svg",
+      "size": 603,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/aiexporter-perplexity.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-05T11:12:49Z"
     },
     {
       "name": "aiexporter.png",
