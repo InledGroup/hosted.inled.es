@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T18:54:30.930Z",
-  "count": 371,
+  "generated_at": "2026-12-08T20:23:48.979Z",
+  "count": 372,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2009,6 +2009,14 @@
       "release": "assets",
       "content_type": "image/webp",
       "uploaded_at": "2026-11-09T12:15:28Z"
+    },
+    {
+      "name": "pulsar-demo-spotlight-2.0.mp4",
+      "size": 13324572,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-demo-spotlight-2.0.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-08T20:23:45Z"
     },
     {
       "name": "pulsar-demo-touch-face-id.mp4",
