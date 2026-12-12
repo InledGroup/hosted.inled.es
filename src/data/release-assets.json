@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T07:58:42.335Z",
-  "count": 372,
+  "generated_at": "2026-12-12T19:26:28.423Z",
+  "count": 373,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -33,6 +33,14 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-09-06T21:06:25Z"
+    },
+    {
+      "name": "2.0-coming-soon.mp4",
+      "size": 950766,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/2.0-coming-soon.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-12T19:26:25Z"
     },
     {
       "name": "2.png",
