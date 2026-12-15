@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:03:22.815Z",
+  "generated_at": "2026-12-15T22:03:37.912Z",
   "count": 377,
   "assets": [
     {
@@ -2468,11 +2468,11 @@
     },
     {
       "name": "seafari-adblock.mp4",
-      "size": 645244,
+      "size": 2010799,
       "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/seafari-adblock.mp4",
       "release": "assets",
       "content_type": "video/mp4",
-      "uploaded_at": "2026-12-04T21:50:30Z"
+      "uploaded_at": "2026-12-15T22:03:34Z"
     },
     {
       "name": "seafari-demo.mp4",
