@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T22:01:15.114Z",
-  "count": 374,
+  "generated_at": "2026-12-15T22:01:59.754Z",
+  "count": 375,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2489,6 +2489,14 @@
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-12-04T21:50:44Z"
+    },
+    {
+      "name": "seafari-profiles.mp4",
+      "size": 37029957,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/seafari-profiles.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-15T22:01:56Z"
     },
     {
       "name": "seafari-tor.mp4",
