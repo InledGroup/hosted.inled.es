@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:16:21.388Z",
+  "generated_at": "2026-12-15T22:01:15.114Z",
   "count": 374,
   "assets": [
     {
@@ -2516,11 +2516,11 @@
     },
     {
       "name": "seafari-wallpapers.mp4",
-      "size": 221449,
+      "size": 13944546,
       "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/seafari-wallpapers.mp4",
       "release": "assets",
       "content_type": "video/mp4",
-      "uploaded_at": "2026-12-04T21:50:57Z"
+      "uploaded_at": "2026-12-15T22:01:12Z"
     },
     {
       "name": "seafari-window-buttons.mp4",
