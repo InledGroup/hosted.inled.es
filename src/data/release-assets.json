@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:46:25.123Z",
-  "count": 388,
+  "generated_at": "2026-12-24T12:52:42.836Z",
+  "count": 389,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2169,6 +2169,14 @@
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-12-24T12:30:05Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-mac-macos-apps-native.mp4",
+      "size": 3290371,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-mac-macos-apps-native.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-24T12:52:39Z"
     },
     {
       "name": "pulsar-pulsaros-2.0-mission-control.mp4",
