@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:52:42.836Z",
-  "count": 389,
+  "generated_at": "2026-12-24T12:53:19.607Z",
+  "count": 390,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2201,6 +2201,14 @@
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-12-24T12:46:21Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-run-macos-full.mp4",
+      "size": 5297074,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-run-macos-full.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-24T12:53:16Z"
     },
     {
       "name": "pulsar-pulsaros-2.0-spotlight.mp4",
