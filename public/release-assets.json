@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:32:10.217Z",
-  "count": 386,
+  "generated_at": "2026-12-24T12:32:57.864Z",
+  "count": 387,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2297,6 +2297,14 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-12-07T10:31:11Z"
+    },
+    {
+      "name": "pulsaros-2.0-installation-demo.mp4",
+      "size": 20281258,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-2.0-installation-demo.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-24T12:32:55Z"
     },
     {
       "name": "pulsaros-2.0-widgets.mp4",
