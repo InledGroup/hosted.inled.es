@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:31:21.512Z",
-  "count": 384,
+  "generated_at": "2026-12-24T12:31:43.967Z",
+  "count": 385,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2289,6 +2289,14 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-12-07T10:31:11Z"
+    },
+    {
+      "name": "pulsaros-2.0-widgets.mp4",
+      "size": 9457931,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-2.0-widgets.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-24T12:31:41Z"
     },
     {
       "name": "pulsaros-firewall-pulsar.svg",
