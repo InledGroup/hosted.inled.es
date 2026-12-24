@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:30:08.678Z",
-  "count": 381,
+  "generated_at": "2026-12-24T12:30:27.107Z",
+  "count": 382,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2161,6 +2161,14 @@
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-12-24T12:30:05Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-notch-isle.mp4",
+      "size": 1612378,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-notch-isle.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-24T12:30:24Z"
     },
     {
       "name": "pulsar-pulsaros-2.0-spotlight.mp4",
