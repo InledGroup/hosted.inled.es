@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:31:43.967Z",
-  "count": 385,
+  "generated_at": "2026-12-24T12:32:10.217Z",
+  "count": 386,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2281,6 +2281,14 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-09-06T21:07:30Z"
+    },
+    {
+      "name": "pulsaros-2.0-cc-independientes.mp4",
+      "size": 5150496,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-2.0-cc-independientes.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-24T12:32:07Z"
     },
     {
       "name": "pulsaros-2.0-desktop-midesktop.png",
