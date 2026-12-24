@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T06:58:03.460Z",
-  "count": 377,
+  "generated_at": "2026-12-24T12:23:25.707Z",
+  "count": 378,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2777,6 +2777,14 @@
       "release": "assets",
       "content_type": "image/gif",
       "uploaded_at": "2026-09-06T21:07:47Z"
+    },
+    {
+      "name": "time-machine-pulsar-pulsaros-2.0.mp4",
+      "size": 1676984,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/time-machine-pulsar-pulsaros-2.0.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-24T12:23:22Z"
     },
     {
       "name": "time-machine.webp",
