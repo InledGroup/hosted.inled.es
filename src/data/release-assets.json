@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:23:25.707Z",
-  "count": 378,
+  "generated_at": "2026-12-24T12:26:30.029Z",
+  "count": 379,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2153,6 +2153,14 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-11-04T20:26:31Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-spotlight.mp4",
+      "size": 26750085,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-spotlight.mp4",
+      "release": "assets",
+      "content_type": "video/mp4",
+      "uploaded_at": "2026-12-24T12:26:27Z"
     },
     {
       "name": "pulsar-screenshot-demo5-nov-26-1.png",
