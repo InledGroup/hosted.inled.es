@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T11:28:51.505Z",
-  "count": 424,
+  "generated_at": "2026-12-25T11:35:10.062Z",
+  "count": 425,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -1105,6 +1105,14 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-11-04T20:27:58Z"
+    },
+    {
+      "name": "flydrop.svg",
+      "size": 1827,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/flydrop.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-25T11:35:07Z"
     },
     {
       "name": "forms-demo-insuite.png",
