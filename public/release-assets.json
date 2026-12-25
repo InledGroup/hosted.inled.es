@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T11:09:04.784Z",
-  "count": 421,
+  "generated_at": "2026-12-25T11:11:04.393Z",
+  "count": 422,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2345,6 +2345,14 @@
       "release": "assets",
       "content_type": "image/webp",
       "uploaded_at": "2026-12-25T10:51:02Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-session-restore-hibernacion-a-disco.png",
+      "size": 8394054,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-session-restore-hibernacion-a-disco.png",
+      "release": "assets",
+      "content_type": "image/png",
+      "uploaded_at": "2026-12-25T11:11:01Z"
     },
     {
       "name": "pulsar-pulsaros-2.0-spotlight.mp4",
