@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T10:57:03.047Z",
-  "count": 420,
+  "generated_at": "2026-12-25T11:09:04.784Z",
+  "count": 421,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2369,6 +2369,14 @@
       "release": "assets",
       "content_type": "image/webp",
       "uploaded_at": "2026-12-25T10:51:08Z"
+    },
+    {
+      "name": "pulsar-pulsaros-vpn-pulsarvpn-phone-2.0.png",
+      "size": 7140102,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-vpn-pulsarvpn-phone-2.0.png",
+      "release": "assets",
+      "content_type": "image/png",
+      "uploaded_at": "2026-12-25T11:09:02Z"
     },
     {
       "name": "pulsar-screenshot-demo5-nov-26-1.png",
