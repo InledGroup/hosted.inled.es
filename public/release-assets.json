@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T10:53:51.689Z",
-  "count": 419,
+  "generated_at": "2026-12-25T10:57:03.047Z",
+  "count": 420,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2233,6 +2233,14 @@
       "release": "assets",
       "content_type": "image/webp",
       "uploaded_at": "2026-12-25T10:50:32Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-mac-macos-reims-vgpu-vm.png",
+      "size": 237270,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-mac-macos-reims-vgpu-vm.png",
+      "release": "assets",
+      "content_type": "image/png",
+      "uploaded_at": "2026-12-25T10:57:00Z"
     },
     {
       "name": "pulsar-pulsaros-2.0-mission-control.mp4",
