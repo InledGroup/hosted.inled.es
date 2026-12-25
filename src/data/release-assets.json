@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T14:58:35.285Z",
-  "count": 426,
+  "generated_at": "2026-12-25T18:05:21.078Z",
+  "count": 431,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2161,6 +2161,46 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-09-06T21:07:30Z"
+    },
+    {
+      "name": "pulsar-mark-mono-ink.svg",
+      "size": 265,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-mark-mono-ink.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-25T18:05:11Z"
+    },
+    {
+      "name": "pulsar-mark-mono-white.svg",
+      "size": 265,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-mark-mono-white.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-25T18:05:18Z"
+    },
+    {
+      "name": "pulsar-mark.svg",
+      "size": 589,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-mark.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-25T18:05:05Z"
+    },
+    {
+      "name": "pulsar-os-horizontal-B-dark.svg",
+      "size": 3779,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-os-horizontal-B-dark.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-25T18:04:58Z"
+    },
+    {
+      "name": "pulsar-os-horizontal-B-light.svg",
+      "size": 3779,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-os-horizontal-B-light.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-25T18:04:51Z"
     },
     {
       "name": "pulsar-pc-cool.mp4",
