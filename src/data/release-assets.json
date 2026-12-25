@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T10:36:12.651Z",
-  "count": 391,
+  "generated_at": "2026-12-25T10:53:51.689Z",
+  "count": 419,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -593,6 +593,14 @@
       "release": "assets",
       "content_type": "image/webp",
       "uploaded_at": "2026-11-09T12:15:09Z"
+    },
+    {
+      "name": "appinstall-appstore-pulsar-uikit-2.0-pulsaros.png",
+      "size": 289042,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/appinstall-appstore-pulsar-uikit-2.0-pulsaros.png",
+      "release": "assets",
+      "content_type": "image/png",
+      "uploaded_at": "2026-12-25T10:53:48Z"
     },
     {
       "name": "appinstall-pulsar-pulsaros-demo-OK.mp4",
@@ -2163,12 +2171,44 @@
       "uploaded_at": "2026-12-24T12:31:18Z"
     },
     {
+      "name": "pulsar-pulsaros-2.0-global-menu.webm",
+      "size": 160577,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-global-menu.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:48:36Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-global-menu.webp",
+      "size": 11096,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-global-menu.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:50:18Z"
+    },
+    {
       "name": "pulsar-pulsaros-2.0-live-wallpaper-supra.mp4",
       "size": 27165300,
       "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-live-wallpaper-supra.mp4",
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-12-24T12:30:05Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-live-wallpaper-supra.webm",
+      "size": 4837198,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-live-wallpaper-supra.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:48:43Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-live-wallpaper-supra.webp",
+      "size": 68318,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-live-wallpaper-supra.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:50:26Z"
     },
     {
       "name": "pulsar-pulsaros-2.0-mac-macos-apps-native.mp4",
@@ -2179,12 +2219,44 @@
       "uploaded_at": "2026-12-24T12:52:39Z"
     },
     {
+      "name": "pulsar-pulsaros-2.0-mac-macos-apps-native.webm",
+      "size": 828627,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-mac-macos-apps-native.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:48:50Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-mac-macos-apps-native.webp",
+      "size": 30824,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-mac-macos-apps-native.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:50:32Z"
+    },
+    {
       "name": "pulsar-pulsaros-2.0-mission-control.mp4",
       "size": 9385625,
       "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-mission-control.mp4",
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-12-24T12:30:59Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-mission-control.webm",
+      "size": 1616324,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-mission-control.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:48:57Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-mission-control.webp",
+      "size": 73104,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-mission-control.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:50:40Z"
     },
     {
       "name": "pulsar-pulsaros-2.0-notch-isle.mp4",
@@ -2195,12 +2267,44 @@
       "uploaded_at": "2026-12-24T12:30:24Z"
     },
     {
+      "name": "pulsar-pulsaros-2.0-notch-isle.webm",
+      "size": 568221,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-notch-isle.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:49:04Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-notch-isle.webp",
+      "size": 71112,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-notch-isle.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:50:47Z"
+    },
+    {
       "name": "pulsar-pulsaros-2.0-our-apps-custom-apps.mp4",
       "size": 74470514,
       "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-our-apps-custom-apps.mp4",
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-12-24T12:46:21Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-our-apps-custom-apps.webm",
+      "size": 6925434,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-our-apps-custom-apps.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:49:12Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-our-apps-custom-apps.webp",
+      "size": 68978,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-our-apps-custom-apps.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:50:54Z"
     },
     {
       "name": "pulsar-pulsaros-2.0-recovery.png",
@@ -2219,12 +2323,44 @@
       "uploaded_at": "2026-12-24T12:53:16Z"
     },
     {
+      "name": "pulsar-pulsaros-2.0-run-macos-full.webm",
+      "size": 449774,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-run-macos-full.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:49:20Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-run-macos-full.webp",
+      "size": 68872,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-run-macos-full.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:51:02Z"
+    },
+    {
       "name": "pulsar-pulsaros-2.0-spotlight.mp4",
       "size": 26750085,
       "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-spotlight.mp4",
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-12-24T12:26:27Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-spotlight.webm",
+      "size": 1881356,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-spotlight.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:49:29Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-spotlight.webp",
+      "size": 64078,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-spotlight.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:51:08Z"
     },
     {
       "name": "pulsar-screenshot-demo5-nov-26-1.png",
@@ -2299,6 +2435,14 @@
       "uploaded_at": "2026-11-09T11:54:58Z"
     },
     {
+      "name": "pulsar-windows-pulsar-demos.webm",
+      "size": 511859,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-windows-pulsar-demos.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:49:36Z"
+    },
+    {
       "name": "pulsar-windows-pulsar-demos.webp",
       "size": 13623392,
       "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-windows-pulsar-demos.webp",
@@ -2323,6 +2467,22 @@
       "uploaded_at": "2026-12-24T12:32:07Z"
     },
     {
+      "name": "pulsaros-2.0-cc-independientes.webm",
+      "size": 2056455,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-2.0-cc-independientes.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:48:05Z"
+    },
+    {
+      "name": "pulsaros-2.0-cc-independientes.webp",
+      "size": 70642,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-2.0-cc-independientes.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:49:50Z"
+    },
+    {
       "name": "pulsaros-2.0-desktop-midesktop.png",
       "size": 4851487,
       "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-2.0-desktop-midesktop.png",
@@ -2339,12 +2499,44 @@
       "uploaded_at": "2026-12-24T12:32:55Z"
     },
     {
+      "name": "pulsaros-2.0-installation-demo.webm",
+      "size": 3174099,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-2.0-installation-demo.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:48:13Z"
+    },
+    {
+      "name": "pulsaros-2.0-installation-demo.webp",
+      "size": 24140,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-2.0-installation-demo.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:49:57Z"
+    },
+    {
       "name": "pulsaros-2.0-widgets.mp4",
       "size": 9457931,
       "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-2.0-widgets.mp4",
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-12-24T12:31:41Z"
+    },
+    {
+      "name": "pulsaros-2.0-widgets.webm",
+      "size": 2776878,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-2.0-widgets.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:48:21Z"
+    },
+    {
+      "name": "pulsaros-2.0-widgets.webp",
+      "size": 71870,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-2.0-widgets.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:50:04Z"
     },
     {
       "name": "pulsaros-firewall-pulsar.svg",
@@ -2417,6 +2609,22 @@
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-12-24T12:26:53Z"
+    },
+    {
+      "name": "pulsaros-pulsar-2.0-face-id.webm",
+      "size": 512851,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-pulsar-2.0-face-id.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:48:29Z"
+    },
+    {
+      "name": "pulsaros-pulsar-2.0-face-id.webp",
+      "size": 13032,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsaros-pulsar-2.0-face-id.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:50:12Z"
     },
     {
       "name": "recovery.webp",
@@ -2889,6 +3097,22 @@
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-12-24T12:23:22Z"
+    },
+    {
+      "name": "time-machine-pulsar-pulsaros-2.0.webm",
+      "size": 508477,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/time-machine-pulsar-pulsaros-2.0.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-25T10:49:43Z"
+    },
+    {
+      "name": "time-machine-pulsar-pulsaros-2.0.webp",
+      "size": 70524,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/time-machine-pulsar-pulsaros-2.0.webp",
+      "release": "assets",
+      "content_type": "image/webp",
+      "uploaded_at": "2026-12-25T10:51:15Z"
     },
     {
       "name": "time-machine.webp",
