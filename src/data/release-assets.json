@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T11:35:10.062Z",
-  "count": 425,
+  "generated_at": "2026-12-25T11:35:25.006Z",
+  "count": 426,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -1113,6 +1113,14 @@
       "release": "assets",
       "content_type": "image/svg+xml",
       "uploaded_at": "2026-12-25T11:35:07Z"
+    },
+    {
+      "name": "flyplay.svg",
+      "size": 663,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/flyplay.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-25T11:35:21Z"
     },
     {
       "name": "forms-demo-insuite.png",
