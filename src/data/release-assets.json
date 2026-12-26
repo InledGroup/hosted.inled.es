@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T22:35:03.331Z",
-  "count": 432,
+  "generated_at": "2026-12-26T22:55:25.984Z",
+  "count": 433,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2313,6 +2313,14 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-12-25T10:57:00Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-macbook-air-face-id.webm",
+      "size": 273261,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-macbook-air-face-id.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-26T22:55:21Z"
     },
     {
       "name": "pulsar-pulsaros-2.0-mission-control.mp4",
