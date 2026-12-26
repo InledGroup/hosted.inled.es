@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T13:34:07.173Z",
-  "count": 431,
+  "generated_at": "2026-12-26T17:08:56.215Z",
+  "count": 432,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2217,6 +2217,14 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-11-04T20:26:31Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-flyplay.webm",
+      "size": 1856992,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-flyplay.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-26T17:08:53Z"
     },
     {
       "name": "pulsar-pulsaros-2.0-global-menu.mp4",
