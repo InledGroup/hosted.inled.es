@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T22:55:25.984Z",
-  "count": 433,
+  "generated_at": "2026-12-26T22:56:29.522Z",
+  "count": 434,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2489,6 +2489,14 @@
       "release": "assets",
       "content_type": "video/mp4",
       "uploaded_at": "2026-11-04T20:35:42Z"
+    },
+    {
+      "name": "pulsar-tinted-pulsaros-2.0-tinted-icons-demo.png",
+      "size": 5506262,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-tinted-pulsaros-2.0-tinted-icons-demo.png",
+      "release": "assets",
+      "content_type": "image/png",
+      "uploaded_at": "2026-12-26T22:56:26Z"
     },
     {
       "name": "pulsar-vpn-static-pulsar-demos.png",
