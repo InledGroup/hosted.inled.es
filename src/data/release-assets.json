@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T19:55:41.375Z",
-  "count": 436,
+  "generated_at": "2026-12-28T20:00:52.484Z",
+  "count": 437,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2217,6 +2217,14 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-11-04T20:26:31Z"
+    },
+    {
+      "name": "pulsar-pulsaros-2.0-circle-draw-shake-search.webm",
+      "size": 278598,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/pulsar-pulsaros-2.0-circle-draw-shake-search.webm",
+      "release": "assets",
+      "content_type": "video/webm",
+      "uploaded_at": "2026-12-28T20:00:48Z"
     },
     {
       "name": "pulsar-pulsaros-2.0-firewall.png",
