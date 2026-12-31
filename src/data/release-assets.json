@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T15:40:02.621Z",
-  "count": 442,
+  "generated_at": "2026-12-31T15:41:10.278Z",
+  "count": 443,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2833,6 +2833,14 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-09-06T21:07:32Z"
+    },
+    {
+      "name": "sailor-icono-claro.svg",
+      "size": 761,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/sailor-icono-claro.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-31T15:41:07Z"
     },
     {
       "name": "sailor-icono-oscuro.svg",
