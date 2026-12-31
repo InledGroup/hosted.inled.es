@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T15:38:38.503Z",
-  "count": 439,
+  "generated_at": "2026-12-31T15:39:31.261Z",
+  "count": 440,
   "assets": [
     {
       "name": "0-codigo-md.gif",
@@ -2833,6 +2833,14 @@
       "release": "assets",
       "content_type": "image/png",
       "uploaded_at": "2026-09-06T21:07:32Z"
+    },
+    {
+      "name": "sailor-logo.svg",
+      "size": 552,
+      "url": "https://github.com/InledGroup/hosted.inled.es/releases/download/assets/sailor-logo.svg",
+      "release": "assets",
+      "content_type": "image/svg+xml",
+      "uploaded_at": "2026-12-31T15:39:28Z"
     },
     {
       "name": "sailor-logotipo.png",
